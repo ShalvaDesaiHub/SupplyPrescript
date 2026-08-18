@@ -1,0 +1,15 @@
+{
+  "model": "XGBoost",
+  "version": "1.0.0",
+  "samples": 500,
+  "features": [
+    "lead_time_days",
+    "historical_delay_rate",
+    "supplier_reliability",
+    "inventory_days",
+    "shipment_cost",
+    "criticality",
+    "quantity"
+  ],
+  "accuracy": 0.63
+}
